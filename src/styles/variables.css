@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #6c63ff;
+  --secondary-color: #ff6584;
+  --accent-color: #4cafef;
+  --dark-bg: #0f172a;
+  --light-bg: #f9fafb;
+  --text-dark: #1f2937;
+  --text-light: #f9fafb;
+  --font-main: 'Poppins', sans-serif;
+  --font-heading: 'Montserrat', sans-serif;
+}

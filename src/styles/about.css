@@ -1,0 +1,126 @@
+.about {
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+.about-hero {
+  height: 60vh;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: center;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.about-hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  text-align: center;
+  color: #fff;
+  border-radius: 12px;
+  margin-bottom: 20px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    align-items: flex-start; 
+    padding-top: 50px;
+  }
+
+  .about-hero .overlay {
+    margin-top: 40px; 
+    margin-bottom: 10px;
+    padding: 30px;
+  }
+
+  .about-hero h1 {
+    font-size: 2rem;
+  }
+
+  .about-hero p {
+    font-size: 1rem;
+  }
+}
+
+
+.about-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #fff; 
+}
+
+.about-hero p {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.about-section {
+  padding: 60px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #6c63ff; 
+}
+
+.about-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.about-cards .card {
+  background: linear-gradient(145deg, #ffffff, #f0f0ff);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-cards .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.about-team {
+  padding: 60px 20px;
+  background: #f7f7ff;
+  text-align: center;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.team-member {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  width: 220px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
